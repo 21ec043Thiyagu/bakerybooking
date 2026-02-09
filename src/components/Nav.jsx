@@ -14,7 +14,7 @@ const Nav = () => {
   </div>
   <div className="flex gap-15 "  >
     <Link to="/" className="bg-black p-2 text-center rounded-2xl w-25 hover:bg-amber-50 hover:text-black" >Home</Link>
-    {/* <Link to="about" className="bg-black p-2 text-center rounded-2xl w-25 hover:bg-amber-50 hover:text-black"  >About</Link> */}
+    <Link to="about" className="bg-black p-2 text-center rounded-2xl w-25 hover:bg-amber-50 hover:text-black"  >About</Link>
     <Link to="shop" className="bg-black p-2 text-center rounded-2xl w-25 hover:bg-amber-50 hover:text-black"   >Shop</Link>
     <Link to="contact"  className="bg-black p-2 text-center rounded-2xl w-25 hover:bg-amber-50 hover:text-black"   >Contact</Link>
   </div>

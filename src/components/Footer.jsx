@@ -4,24 +4,39 @@ import linkedin from "../assets/linkedin.png"
 
 const Footer = () => {
   return (
-   <>
-   <div  className="bg-amber-900 h-50 text-white" >
-    <div className="flex gap-4 p-1 " >
-      <img src={phone} alt="" className="w-8" />
-      Contact : 9677430709
-    </div>
+    <div className="bg-amber-900 text-white px-6 py-6">
+    
+      {/* Contact Info */}
+      <div className="flex flex-col items-center gap-4 text-sm">
+        
+        <a href="tel:9677430709" className="flex items-center gap-3 hover:text-amber-300 transition">
+          <img src={phone} alt="phone" className="w-5" />
+          <span>+91 96774 30709</span>
+        </a>
 
-    <div className="flex gap-5  m-2 p-1"  >
-      <img src={mail} alt=""  className="w-5" />
-      Email : syedthiyagu@gmail.com
+        <a href="mailto:syedthiyagu@gmail.com" className="flex items-center gap-3 hover:text-amber-300 transition">
+          <img src={mail} alt="email" className="w-5" />
+          <span>syedthiyagu@gmail.com</span>
+        </a>
+
+        <a
+          href="https://linkedin.com/in/thiyagarajan-s-66036233a"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-3 hover:text-amber-300 transition"
+        >
+          <img src={linkedin} alt="linkedin" className="w-5" />
+          <span>LinkedIn Profile</span>
+        </a>
+
+      </div>
+
+      {/* Bottom line */}
+      <p className="text-center text-xs text-amber-200 mt-6">
+        © 2026 All Rights Reserved
+      </p>
+
     </div>
-    <div  className="flex gap-5 p-2 m-2 "   >
-       <img src={linkedin} alt="" className="w-5" />
-      Linkedin : linkedin.com/in/thiyagarajan-s-66036233a
-    </div>
-   </div>
-   
-   </>
   )
 }
 

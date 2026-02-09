@@ -5,6 +5,7 @@ import About from "./components/About"
 import Shop from "./components/Shop"
 import Contact from "./components/Contact"
 import Footer from "./components/Footer"
+import ShoopingMarket from "./components/ShopingMarket"
 
 
 const App = () => {
@@ -16,13 +17,15 @@ const App = () => {
     <Routes>
 
      <Route  path="/" element={<Home/>}  />
-       {/* <Route  path="about" element={<About/>}  /> */}
+       <Route  path="about" element={<About/>}  />
          <Route  path="shop" element={<Shop/>}  />
            <Route  path="contact" element={<Contact/>}  />
+           <Route path="/data/:id" element={<ShoopingMarket/>}  />
+          
 
     </Routes>
   </main>
-  <Footer/>
+
    </>
   )
 }
