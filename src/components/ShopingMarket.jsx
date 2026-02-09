@@ -168,10 +168,10 @@ const ShoopingMarket = () => {
 
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 to-pink-50 py-10 px-4">
+    <div className="min-h-screen  from-orange-50 to-pink-50 py-10 px-4">
       <div className="max-w-4xl mx-auto">
         
-        {/* Product Details Card */}
+       
         <div className="bg-white rounded-3xl shadow-2xl overflow-hidden mb-8">
           <div className="md:flex">
             {/* Image Section */}
@@ -185,13 +185,13 @@ const ShoopingMarket = () => {
             
             {/* Details Section */}
             <div className="md:w-1/2 p-8">
-              <span className="inline-block bg-orange-100 text-orange-600 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+              <span className="inline-block px-4 py-1 rounded-full text-sm font-semibold mb-4">
                 {datapocess.category}
               </span>
               <h1 className="text-4xl font-bold text-gray-800 mb-3">
                 {datapocess.name}
               </h1>
-              <p className="text-3xl font-bold text-orange-500 mb-4">
+              <p className="text-3xl font-bold mb-4">
                 {datapocess.price}
               </p>
               <p className="text-gray-600 leading-relaxed">
